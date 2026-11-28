@@ -1,11 +1,13 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="carrier-lockup-dark.svg">
   <img alt="Carrier" src="carrier-lockup-light.svg" width="324" height="36">
 </picture>
+</p>
 
 Carrier is a framework for bulletin board systems in PHP 8.5, and a working board built on it. One process serves telnet, SSH, rlogin and a browser terminal at the same time, so a caller on SyncTERM can chat with one in Chrome.
 
-<img alt="A tour of the board: matrix, main menu, messages, editor, doors, teleconference, amber theme" src="https://raw.githubusercontent.com/getcarrier/carrier/main/docs/images/tour.gif" width="640">
+<p><img alt="A tour of the board: matrix, main menu, messages, editor, doors, teleconference, amber theme" src="https://raw.githubusercontent.com/getcarrier/carrier/main/docs/images/tour.gif" width="640"></p>
 
 ```bash
 composer create-project carrier/app my-board
