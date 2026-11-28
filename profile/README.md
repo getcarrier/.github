@@ -15,7 +15,7 @@ cd my-board
 php carrier serve
 ```
 
-Then call in with `telnet localhost 2323`, `ssh -p 2222 new@localhost` or <http://localhost:8080>. The first account you apply for becomes the sysop.
+Then call in with `telnet localhost 2323`, `ssh -p 2222 new@localhost` or <http://localhost:8080>. The first account you apply for becomes the sysop. Or try the demo board in your browser at [carrierbbs.com/demo](https://carrierbbs.com/demo).
 
 | Repository | |
 |---|---|
@@ -23,4 +23,4 @@ Then call in with `telnet localhost 2323`, `ssh -p 2222 new@localhost` or <http:
 | [framework](https://github.com/getcarrier/framework) | `carrier/framework`, split from the monorepo. Read-only. |
 | [app](https://github.com/getcarrier/app) | `carrier/app`, the starter project, split from the monorepo. Read-only. |
 
-[Getting started](https://github.com/getcarrier/carrier/blob/main/docs/getting-started.md) · [Documentation](https://github.com/getcarrier/carrier/tree/main/docs) · MIT licensed
+[carrierbbs.com](https://carrierbbs.com) · [Getting started](https://carrierbbs.com/docs/getting-started) · [Documentation](https://carrierbbs.com/docs) · [Demo board](https://carrierbbs.com/demo) · MIT licensed
